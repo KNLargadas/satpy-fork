@@ -66,6 +66,7 @@ The following people have made contributions to this project:
 - [Jussi Leinonen (jleinonen)](https://github.com/jleinonen) - meteoswiss
 - [Thomas Leppelt (m4sth0)](https://github.com/m4sth0) - Deutscher Wetterdienst
 - [Lu Liu (yukaribbba)](https://github.com/yukaribbba)
+- [Toyeshh Medikonda (toyeshhm)](https://github.com/toyeshhm)
 - [Andrea Meraner (ameraner)](https://github.com/ameraner)
 - [Aronne Merrelli (aronnem)](https://github.com/aronnem)
 - [Luca Merucci (lmeru)](https://github.com/lmeru)
@@ -99,6 +100,7 @@ The following people have made contributions to this project:
 - [Hauke Schulz (observingClouds)](https://github.com/observingClouds)
 - [Jakub Seidl (seidlj)](https://github.com/seidlj)
 - Martin Setvak - CHMI
+- [Mohd Shahvez (mrorobot)](https://github.com/mrorobot)
 - [Will Sharpe (wjsharpe)](https://github.com/wjsharpe)
 - [Eysteinn Sigurðsson (eysteinn)](https://github.com/eysteinn)
 - [Jean-Luc Shaw (jeanlucshaw)](https://github.com/jeanlucshaw)
@@ -127,3 +129,6 @@ The following people have made contributions to this project:
 - [sapunyangkut](https://github.com/sapunyangkut)
 - [Tamon-James](https://github.com/Tamon-James)
 - [Mehmet Yağız Maktav (myagizmaktav)](https://github.com/myagizmaktav)
+- [maoji-y](https://github.com/maoji-y)
+- [JoshuaPinckard](https://github.com/JoshuaPinckard)
+- [rmz-oz (rmz-oz)](https://github.com/rmz-oz)
